@@ -17,7 +17,7 @@ export default function Footer() {
               Manufacturer-Confirmed Fits from Dimensional Matches.
             </p>
             <p className="mt-4 text-[11px] text-slate-400">
-              Operated by <strong className="text-slate-200">{LEGAL_OWNER.name}</strong> ({LEGAL_OWNER.location}) ·{" "}
+              {LEGAL_OWNER.location} ·{" "}
               <a href={`mailto:${LEGAL_OWNER.email}`} className="underline hover:text-white">
                 {LEGAL_OWNER.email}
               </a>
@@ -65,6 +65,11 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/carlos-eden-lingan-borja/" className="hover:text-white transition-colors">
+                  Owner &amp; Publisher
+                </Link>
+              </li>
+              <li>
                 <Link href="/about/" className="hover:text-white transition-colors">
                   About Us &amp; Fit Methodology
                 </Link>
@@ -102,9 +107,15 @@ export default function Footer() {
             As an Amazon Associate we earn from qualifying purchases at no additional cost to you.
           </p>
           <p className="mt-2">
-            © {new Date().getFullYear()} {SITE_DOMAIN} · Owned by {LEGAL_OWNER.name}, {LEGAL_OWNER.location}. All
-            brand names and instrument models belong to their respective owners and are used strictly
-            for dimensional compatibility reference.
+            © {new Date().getFullYear()} {SITE_DOMAIN} · This website is owned by{" "}
+            <Link
+              href="/carlos-eden-lingan-borja/"
+              className="font-semibold text-[#fbbf24] underline decoration-[#fbbf24]/60 underline-offset-2 transition-colors hover:text-white"
+            >
+              CARLOS EDEN LINGAN BORJA
+            </Link>
+            . All brand names and instrument models belong to their respective owners and are used
+            strictly for dimensional compatibility reference.
           </p>
         </div>
       </div>
